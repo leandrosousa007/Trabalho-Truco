@@ -36,7 +36,7 @@ public class Partida {
         this.sc = sc;
         this.historico = new Historico();
     }
-
+    //s
     public void iniciar() {
         //Registra a queda para as duplas
         dupla1.registrarQuedaJogada();
